@@ -1,0 +1,20 @@
+{
+  "title": "Home PA",
+  "volume": 50,
+  "pre_announce": true,
+  "chime": "chime_start.wav",
+  "tts_engine": "hass/tts.google_ai_tts",
+  "language": "en",
+  "clip_voice": "en-GB-RyanNeural",
+  "exclude_players": ["Local Audio"],
+  "groups": {
+    "Downstairs": ["Kitchen", "Living Room"],
+    "Bedrooms": ["Bedroom"]
+  },
+  "messages": [
+    {"id": "dinner", "category": "Household", "label": "Dinner ready", "text": "Dinner is ready."},
+    {"id": "door", "category": "Household", "label": "Door", "text": "Someone is at the door."},
+    {"id": "come-here", "category": "Household", "label": "Come here", "text": "Can you come here, please?"},
+    {"id": "doorbell", "category": "Sounds", "label": "Doorbell", "file": "doorbell.mp3"}
+  ]
+}

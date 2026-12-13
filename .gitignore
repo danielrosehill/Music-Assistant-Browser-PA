@@ -1,0 +1,5 @@
+.env
+data/
+config/config.json
+config/clips/
+__pycache__/

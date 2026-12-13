@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Home PA</title><link rel="stylesheet" href="pa.css"><link rel="manifest" href="manifest.webmanifest">
+</head><body>
+<header><h1 id="title">Home PA</h1><span id="status"></span></header>
+<section><h2>Send to</h2><div id="targets" class="chips"></div></section>
+<section class="talk">
+  <button id="ptt" aria-label="Hold to talk">Hold to talk</button>
+  <div class="hint">Hold the button (or Space) and speak; it plays when you let go, after the chime.</div>
+  <label class="vol">Volume <input id="vol" type="range" min="10" max="100" step="5"><span id="volv"></span></label>
+</section>
+<section><h2>Say</h2>
+  <form id="sayf"><input id="sayt" maxlength="400" placeholder="Type a message to speak"><button>Say</button></form>
+</section>
+<section><h2>Messages</h2><div id="msgs"></div></section>
+<script src="pa.js"></script>
+</body></html>

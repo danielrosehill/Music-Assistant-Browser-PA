@@ -1,0 +1,18 @@
+name: home-pa
+
+services:
+  app:
+    build: .
+    image: music-assistant-browser-pa:local
+    container_name: home-pa
+    restart: unless-stopped
+    env_file: .env            # MA_TOKEN, CF_ACCESS_AUD (never committed)
+    environment:
+      - MA_URL=${MA_URL:-http://homeassistant.local:8095}
+      - PA_LAN_BASE=${PA_LAN_BASE:?set PA_LAN_BASE to the URL Music Assistant can reach this app on}
+      - CF_ACCESS_TEAM_DOMAIN=${CF_ACCESS_TEAM_DOMAIN:-}
+    ports:
+      - "${PA_PORT:-8120}:8000"
+    volumes:
+      - ./data:/data
+      - ./config:/srv/config:ro
